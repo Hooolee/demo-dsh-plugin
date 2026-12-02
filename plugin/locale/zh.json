@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "跨会话参数示例",
+    "description": "教学用 Host 插件：从 profile 配置读取几个参数，并将其加入使用此插件的新会话提示词。适合学习 bundle patch 和 apply；参数不是每个会话独立保存的。"
+  }
+}

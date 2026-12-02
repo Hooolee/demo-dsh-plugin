@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cross-session parameter example",
+    "description": "A teaching Host plugin that reads several profile configuration values and adds them to prompts in new sessions using this plugin. Demonstrates reading bundle configuration in apply; values are not stored separately per session."
+  }
+}

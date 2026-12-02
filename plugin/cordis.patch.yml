@@ -1,0 +1,8 @@
+- insert:
+    - id: plugin-session-params
+      name: '@local/dsh-session-params'
+      config:
+        greeting: 你好
+        favoriteColor: 蓝色
+        note: '这些值通过插件配置持久化，可由后续新会话读取。'
+        enabled: true
